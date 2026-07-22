@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Hanoi travel guide for foreigners</string>
+    <string name="title_activity_map_hoan_kiem">MapHoanKiem</string>
+    <string name="title_activity_map_nhatho">MapNhatho</string>
+    <string name="title_activity_map_tran_quoc">MapTranQuoc</string>
+    <string name="title_activity_map_ba_dinh">MapBaDinh</string>
+    <string name="title_activity_map_nhahat">MapNhahat</string>
+    <string name="title_activity_map_quoc_tu_giam">MapQuocTuGiam</string>
+    <string name="title_activity_mapbanhmi">Mapbanhmi</string>
+    <string name="title_activity_mapchaca">Mapchaca</string>
+    <string name="title_activity_mapcafegiang">Mapcafegiang</string>
+    <string name="title_activity_mapcafe">Mapcafe</string>
+    <string name="title_activity_mapcharuoi">Mapcharuoi</string>
+    <string name="title_activity_mapkem">Mapkem</string>
+    <string name="title_activity_mappho">Mappho</string>
+    <string name="title_activity_mapbunrieu">Mapbunrieu</string>
+    <string name="title_activity_mapbuncha">Mapbuncha</string>
+    <string name="title_activity_mapcom">Mapcom</string>
+</resources>
